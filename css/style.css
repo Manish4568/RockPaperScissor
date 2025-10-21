@@ -1,0 +1,51 @@
+/* CSS Variables - Update these based on Figma design */
+:root {
+    --primary-color: #0074B6;
+    --secondary-color: #FFA943;
+    --background-color: #8CC461;
+    --text-dark: #252525;
+    --text-light: #FFFFFF;
+    --border-color: #FFFFFF;
+    --winner-glow: #2DD881;
+    --shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background-color: var(--background-color);
+    min-height: 100vh;
+    position: relative;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Button Base Styles */
+button {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
